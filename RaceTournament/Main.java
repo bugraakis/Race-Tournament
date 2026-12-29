@@ -233,7 +233,7 @@ public class Main {
     }
 
     static void loadCars() throws Exception {
-        BufferedReader reader = new BufferedReader(new FileReader("cars.txt"));
+        BufferedReader reader = new BufferedReader(new FileReader("Cars.txt"));
         String line = reader.readLine();
         while ((line = reader.readLine()) != null) {
             if (line.trim().isEmpty()) continue;
@@ -246,7 +246,7 @@ public class Main {
     }
 
     static void loadTracks() throws Exception {
-        BufferedReader reader = new BufferedReader(new FileReader("tracks.txt"));
+        BufferedReader reader = new BufferedReader(new FileReader("Tracks.txt"));
         String line = reader.readLine();
         while ((line = reader.readLine()) != null) {
             if (line.trim().isEmpty()) continue;
